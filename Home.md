@@ -1,1 +1,1 @@
-Welcome to the todos wiki!
+[Initial plans](https://github.com/kovacsandor/todos/wiki/Initial-plans)
